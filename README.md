@@ -2,7 +2,7 @@
 
 This project demonstrates the use of **nested classes**, **access modifiers**, and **anonymous classes** in Java.
 
-## 🧩 Concepts Demonstrated
+## Concepts Demonstrated
 
 ### 1. Nested Classes
 Java allows defining a class within another class. These are called **nested classes** and can be of two types:
@@ -45,7 +45,7 @@ This is a message from the static nested class.
 Hello from the anonymous class!
 ```
 
-### 💡 Key Takeaways
+### Key Takeaways
 - Nested classes help group logically related classes together.
 - Access modifiers define how these classes interact with each other.
 - Anonymous classes simplify quick one-time class implementations.
